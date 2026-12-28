@@ -1,6 +1,6 @@
 # 机场节点 IP 纯净度实测数据
 
-连上机场节点，用 [IPPure](https://ippure.com/) 检测出口 IP，再把结果和日期记下来。目前有 **14 家机场、56 个节点**，最近检测于 2026 年 12 月 24 日。
+连上机场节点，用 [IPPure](https://ippure.com/) 检测出口 IP，再把结果和日期记下来。目前有 **20 家机场、80 个节点**，最近检测于 2026 年 12 月 28 日。
 
 完整记录、检测截图和解读在 **[节点IP实测 jiedianip.blog](https://jiedianip.blog/)**。
 
@@ -12,6 +12,7 @@
 |---|---|---|---|---|
 | [闪跃](https://jiedianip.blog/shice/shanyue/) | 49% | 52% | 36% | 44% |
 | [微风网络](https://jiedianip.blog/shice/weifeng/) | 54% | 49% | 55% | 49% |
+| [飞猫云](https://jiedianip.blog/shice/feimaoyun/) | 13% | 57% | 62% | 61% |
 | [暮光加速](https://jiedianip.blog/shice/muguang/) | 11% | 51% | 29% | 33% |
 | [大佬云](https://jiedianip.blog/shice/dalaoyun/) | 3% | 35% | 32% | 52% |
 | [Firefly](https://jiedianip.blog/shice/firefly/) | 52% | 46% | 36% | 51% |
@@ -24,6 +25,11 @@
 | [飞V](https://jiedianip.blog/shice/feiv/) | 10% | 20% | 40% | 26% |
 | [隐形人](https://jiedianip.blog/shice/yinxingren/) | 19% | 20% | 32% | 26% |
 | [灵动云](https://jiedianip.blog/shice/lingdongyun/) | 7% | 27% | 32% | 26% |
+| [U1S1](https://jiedianip.blog/shice/u1s1/) | 46% | 53% | 48% | 79% |
+| [快狸](https://jiedianip.blog/shice/kuaili/) | 11% | 27% | 40% | 34% |
+| [边缘节点](https://jiedianip.blog/shice/bianyuan/) | 12% | 52% | 37% | 34% |
+| [一翻云](https://jiedianip.blog/shice/yifanyun/) | 10% | 22% | 37% | 35% |
+| [二猫云](https://jiedianip.blog/shice/ermaoyun/) | 6% | 26% | 38% | 47% |
 
 排列顺序不是排名。每家每个地区只测了一个节点，**不能代表整家机场**。
 
@@ -31,10 +37,10 @@
 
 | 地区 | 节点数 | 平均系数 | 最低 | 最高 | 原生 IP | 广播 IP |
 |---|---|---|---|---|---|---|
-| [香港](https://jiedianip.blog/shice/xianggang/) | 14 | 34% | 3% | 54% | 0 | 14 |
-| [台湾](https://jiedianip.blog/shice/taiwan/) | 14 | 42% | 20% | 53% | 0 | 14 |
-| [新加坡](https://jiedianip.blog/shice/xinjiapo/) | 14 | 40% | 29% | 55% | 4 | 10 |
-| [美国](https://jiedianip.blog/shice/meiguo/) | 14 | 46% | 26% | 71% | 14 | 0 |
+| [香港](https://jiedianip.blog/shice/xianggang/) | 20 | 29% | 3% | 54% | 0 | 20 |
+| [台湾](https://jiedianip.blog/shice/taiwan/) | 20 | 41% | 20% | 57% | 0 | 20 |
+| [新加坡](https://jiedianip.blog/shice/xinjiapo/) | 20 | 41% | 29% | 62% | 8 | 12 |
+| [美国](https://jiedianip.blog/shice/meiguo/) | 20 | 46% | 26% | 79% | 20 | 0 |
 
 ## 哪个定位来源最常认错
 
@@ -42,12 +48,12 @@
 
 | 定位来源 | 查过的节点 | 认对地区 |
 |---|---|---|
-| Cloudflare | 50 | 50（100%） |
-| DB-IP | 56 | 56（100%） |
-| MaxMind | 56 | 56（100%） |
-| IPinfo | 56 | 56（100%） |
-| IP2Location | 56 | 51（91%） |
-| Bilibili | 56 | 14（25%） |
+| Cloudflare | 71 | 71（100%） |
+| DB-IP | 80 | 80（100%） |
+| MaxMind | 80 | 80（100%） |
+| IPinfo | 80 | 80（100%） |
+| IP2Location | 80 | 72（90%） |
+| Bilibili | 80 | 20（25%） |
 
 原因见：[香港节点为什么显示成美国](https://jiedianip.blog/jiaocheng/xianggang-xianshi-meiguo/)
 
